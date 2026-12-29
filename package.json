@@ -64,6 +64,7 @@
   "tree-sitter": [
     {
       "scope": "source.talon",
+      "highlights": "queries/highlights.scm",
       "file-types": [
         "talon"
       ]

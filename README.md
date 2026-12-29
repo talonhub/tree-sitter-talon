@@ -4,6 +4,9 @@
 
 Unofficial Talon file grammar for [tree-sitter].
 
+The package includes a [syntax highlighting query](queries/highlights.scm) for
+editors and other Tree-sitter clients. The active theme selects the colors.
+
 References:
 
 - [Talon Community Wiki - .talon Files][talon-wiki]
